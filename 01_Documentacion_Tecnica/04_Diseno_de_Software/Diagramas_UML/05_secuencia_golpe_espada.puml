@@ -1,0 +1,30 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+skinparam roundcorner 8
+skinparam ArrowColor #444444
+title Diagrama de secuencia - golpe de espada contra un jefe
+actor Jugador
+participant GamePanel
+participant World
+participant Player
+participant Boss
+participant EventBus
+participant EventLog
+Jugador -> GamePanel : pulsa J
+GamePanel -> World : update(dt, input)
+World -> Player : update(dt, input)
+Player --> World : inicia golpe
+World -> Player : consumeSwing()
+Player --> World : true
+World -> Boss : damage(SWORD_DAMAGE)
+alt jefe tangible
+  Boss --> World : true
+  World -> EventBus : publish(BOSS_HIT)
+  EventBus -> EventLog : onEvent
+else jefe intangible (sombra)
+  Boss --> World : false
+end
+World -> World : desviar proyectiles en el arco
+@enduml

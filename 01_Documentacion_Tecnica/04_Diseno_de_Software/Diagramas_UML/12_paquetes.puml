@@ -1,0 +1,41 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+title Diagrama de paquetes (dependencias reales extraidas de los imports, sin ciclos)
+package "com.bossrush" {
+  package boss
+  package core
+  package dto
+  package events
+  package game
+  package model
+  package persistence
+  package render
+  package ui
+}
+boss ..> core
+boss ..> events
+boss ..> model
+dto ..> persistence
+game ..> boss
+game ..> core
+game ..> events
+game ..> model
+model ..> core
+persistence ..> core
+persistence ..> events
+render ..> boss
+render ..> core
+render ..> dto
+render ..> events
+render ..> game
+render ..> model
+ui ..> boss
+ui ..> core
+ui ..> dto
+ui ..> events
+ui ..> game
+ui ..> persistence
+ui ..> render
+@enduml

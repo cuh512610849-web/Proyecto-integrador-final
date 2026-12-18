@@ -1,0 +1,22 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+title Modelo fisico - perfiles.csv (UTF-8, separador ';')
+hide circle
+class "perfiles.csv" as F {
+  linea 1 (encabezado): nombre;partidas;victorias;mejor_puntaje;mejor_tiempo;integridad
+  linea n: Ember;12;3;7420;412.50;<sha256>
+  --
+  nombre: VARCHAR(12) [A-Za-z0-9 y acentos], unico sin distinguir mayusculas
+  partidas: INT >= 0
+  victorias: INT >= 0, <= partidas
+  mejor_puntaje: INT >= 0
+  mejor_tiempo: DECIMAL(8,2), separador punto
+  integridad: CHAR(64) = SHA-256(sal + nombre;partidas;victorias;mejor_puntaje;mejor_tiempo)
+}
+note right of F
+Ubicacion: ~/.bossrush/ o BOSSRUSH_HOME.
+Filas con suma incorrecta o campos invalidos se descartan al leer.
+end note
+@enduml

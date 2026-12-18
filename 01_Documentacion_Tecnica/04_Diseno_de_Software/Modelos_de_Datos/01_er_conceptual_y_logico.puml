@@ -1,0 +1,39 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+title Diagrama entidad-relacion (conceptual) y modelo logico persistido
+hide circle
+entity "JUGADOR" as J {
+  * nombre : texto (PK)
+  --
+}
+entity "PARTIDA" as P <<transitoria: no se persiste>> {
+  * id_partida
+  --
+  jefes_derrotados
+  golpes_recibidos
+  segundos
+  puntaje
+  victoria
+}
+entity "JEFE" as B <<catalogo en codigo>> {
+  * indice : 1..5 (PK)
+  --
+  nombre
+  vida_maxima
+  forma_inicial
+}
+entity "PERFIL (archivo perfiles.csv)" as PF {
+  * nombre : texto (PK, 3-12 caracteres)
+  --
+  partidas : entero >= 0
+  victorias : entero >= 0
+  mejor_puntaje : entero >= 0
+  mejor_tiempo : decimal (s), 0 = sin victoria
+  integridad : SHA-256 hex (64)
+}
+J ||--o{ P : juega
+P }o--o{ B : enfrenta (1 a 5)
+J ||--|| PF : se resume en
+@enduml

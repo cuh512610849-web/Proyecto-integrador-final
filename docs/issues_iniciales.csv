@@ -1,0 +1,17 @@
+titulo,cuerpo,etiqueta
+RF-01/02 Menu con validacion de nombre,"Implementado y probado (CP-03, CP-04). Cerrar tras revisar el codigo.",requisito
+"RF-03/05 Movimiento, espada y esquiva de Ember",Implementado y probado.,requisito
+RF-06/07 Cinco jefes con formas sombra y slime,Implementado y probado.,requisito
+"RF-08/09 Vida, puntaje y pantalla final",Implementado y probado.,requisito
+RF-10 Perfil persistente con integridad,Implementado y probado (CP-21).,requisito
+"RF-11/12/13 Pausa, esbirros y HUD",Implementado y probado.,requisito
+RF-14 Modos --version y --selftest,Implementado; verificar en CI.,requisito
+"CAM-01 Refactorizar Boss con State, Strategy y Factory Method",Ver 05_Patrones_y_Calidad_Interna.,mejora
+CAM-02 Introducir BossContext,Elimina el ciclo game-boss.,mejora
+DEF-05 Validar balance de dificultad con jugadores reales,Ejecutar CP-35 y ajustar BossCreators.,defecto
+LIM-02 Mostrar aviso si falla el guardado del perfil,Hoy se lanza una excepcion no controlada.,mejora
+"LIM-04 Dividir Renderer en BossPainter, HudPainter y MenuPainter",Reduce CC 84 y mejora cohesion.,mejora
+CP-36 Probar el JAR en Windows y macOS,Registrar resultado en el XLSX.,prueba
+CP-37 Verificar la release v1.0.0 generada por CI,"Descargar JAR, SHA-256 y --selftest.",prueba
+CI/CD Demostrar fallo controlado y correccion,Usar demo_fallo_controlado.sh.,ci
+Rollback con releases reales,Usar rollback.sh.,ci

@@ -1,0 +1,38 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+skinparam roundcorner 8
+skinparam ArrowColor #444444
+left to right direction
+title Diagrama de casos de uso - Ember: Boss Rush de Sombras
+actor "Jugador" as J
+actor "Sistema de archivos\n(perfiles.csv)" as FS <<sistema>>
+rectangle "Ember: Boss Rush de Sombras" {
+  usecase "UC-01 Ingresar nombre\ny comenzar partida" as UC1
+  usecase "UC-02 Validar nombre" as UC2
+  usecase "UC-03 Mover a Ember" as UC3
+  usecase "UC-04 Atacar con espada" as UC4
+  usecase "UC-05 Esquivar (dash)" as UC5
+  usecase "UC-06 Combatir jefe" as UC6
+  usecase "UC-07 Pausar / reanudar" as UC7
+  usecase "UC-08 Ver resultado final" as UC8
+  usecase "UC-09 Consultar perfil\ny estadisticas" as UC9
+  usecase "UC-10 Guardar perfil" as UC10
+}
+J --> UC1
+J --> UC3
+J --> UC4
+J --> UC5
+J --> UC7
+J --> UC8
+J --> UC9
+UC1 ..> UC2 : <<include>>
+UC6 ..> UC3 : <<include>>
+UC6 ..> UC4 : <<include>>
+UC5 ..> UC6 : <<extend>>
+UC1 ..> UC6 : <<include>>
+UC8 ..> UC10 : <<include>>
+UC9 --> FS
+UC10 --> FS
+@enduml

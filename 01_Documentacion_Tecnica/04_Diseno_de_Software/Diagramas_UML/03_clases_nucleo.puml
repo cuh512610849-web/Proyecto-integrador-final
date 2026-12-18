@@ -1,0 +1,89 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+skinparam roundcorner 8
+skinparam ArrowColor #444444
+title Diagrama de clases - nucleo del juego, eventos y persistencia
+hide empty members
+class World {
+  +state: State
+  +bossIndex: int
+  +runTime: double
+  +update(dt, input)
+  +startRun(): boolean
+  +spawnProjectile(...)
+}
+enum "World.State" as WS {
+  MENU
+  INTRO
+  FIGHT
+  BOSS_DOWN
+  PAUSED
+  GAME_OVER
+  WIN
+}
+class Player {
+  +hp: int
+  +update(dt, input)
+  +takeDamage(n): boolean
+  +consumeSwing(): boolean
+}
+class Projectile
+class Minion
+abstract class Entity
+class Boss
+class InputState
+class EventBus {
+  +subscribe(listener)
+  +publish(event, data)
+}
+interface GameListener {
+  +onEvent(event, data)
+}
+class EventLog
+class ProfileUpdater
+interface ProfileRepository {
+  +find(name): Optional<PlayerProfile>
+  +save(profile)
+}
+class FileProfileRepository
+class PlayerProfile {
+  +name
+  +runs
+  +victories
+  +bestScore
+  +bestTimeSeconds
+  -integrity
+}
+class PlayerProfileDTO <<record>>
+class PlayerProfileMapper {
+  +toDto(profile): PlayerProfileDTO
+}
+class NameValidator
+class ScoreCalculator
+class RunResult <<record>>
+interface BossContext
+World ..|> BossContext
+World "1" *-- "1" Player
+World "1" o-- "0..1" Boss
+World "1" *-- "*" Projectile
+World "1" *-- "0..5" Minion
+World *-- EventBus
+World ..> NameValidator
+World ..> ScoreCalculator
+World ..> RunResult
+World --> WS
+Entity <|-- Player
+Entity <|-- Projectile
+Entity <|-- Minion
+Entity <|-- Boss
+EventBus "1" o-- "*" GameListener
+GameListener <|.. EventLog
+GameListener <|.. ProfileUpdater
+ProfileUpdater --> ProfileRepository
+ProfileRepository <|.. FileProfileRepository
+FileProfileRepository ..> PlayerProfile
+PlayerProfileMapper ..> PlayerProfile
+PlayerProfileMapper ..> PlayerProfileDTO
+@enduml

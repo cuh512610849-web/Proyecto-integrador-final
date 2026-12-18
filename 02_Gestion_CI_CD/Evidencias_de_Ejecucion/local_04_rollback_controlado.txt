@@ -1,0 +1,9 @@
+# Rollback en entorno controlado (local): de v1.0.0 a v0.9.0
+# Version en ejecucion antes del rollback:
+Ember: Boss Rush de Sombras v1.0.0
+# Comando: bash scripts/rollback.sh v0.9.0 --local /tmp/releases
+ember-boss-rush-0.9.0.jar: OK
+Ember: Boss Rush de Sombras v0.9.0
+SELFTEST victoria=true jefes=5 render=true
+ROLLBACK OK: la version v0.9.0 fue verificada. Ejecutala con: java -jar /tmp/rb/ember-boss-rush-*.jar
+EXIT_CODE=0

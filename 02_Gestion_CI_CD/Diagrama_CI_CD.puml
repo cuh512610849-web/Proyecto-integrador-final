@@ -1,0 +1,41 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+title Flujo CI/CD - Ember Boss Rush (GitHub Actions)
+|Desarrollo|
+start
+:Crear issue y rama feature/*;
+:Commits locales + pruebas (scripts/test_sin_maven.sh);
+:Abrir Pull Request a main;
+|CI (en cada push / PR)|
+:Escaneo de secretos;
+:mvn verify = compilar (-Xlint:all -Werror)\n+ pruebas JUnit + cobertura JaCoCo;
+:Selftest del JAR (--selftest);
+fork
+  :CodeQL (analisis estatico);
+fork again
+  :Dependency Review (solo PR);
+end fork
+if (¿Todo en verde?) then (no)
+  :Bloquear fusion y liberacion;
+  :Corregir (nuevo commit);
+  detach
+else (si)
+endif
+|Integracion|
+:Revision tecnica y fusion a main;
+|Liberacion y CD (tag v*)|
+:Crear tag vX.Y.Z;
+:Publicar GitHub Release\n(JAR + SHA256SUMS.txt);
+|Operacion|
+:Descargar el artefacto publicado;
+:Verificar SHA-256, --version y --selftest;
+|Retroalimentacion|
+:Registrar incidencias (issues) y\nnuevas verificaciones;
+if (¿Version defectuosa?) then (si)
+  :Rollback: scripts/rollback.sh vANTERIOR;
+else (no)
+endif
+stop
+@enduml

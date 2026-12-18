@@ -1,0 +1,27 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+skinparam roundcorner 8
+skinparam ArrowColor #444444
+title Arquitectura general - capas y flujo de datos
+skinparam rectangle {
+  RoundCorner 12
+}
+rectangle "Presentacion\n(ui + render)\nSwing, lienzo 320x180 x3" as P #E3F2FD
+rectangle "Aplicacion / Dominio\n(game.World, boss, model, core)\nSimulacion sin Swing, determinista" as D #FFF3E0
+rectangle "Eventos (Observer)\nEventBus - EventLog - ProfileUpdater" as E #F3E5F5
+rectangle "Datos\n(persistence + dto)\nCSV con SHA-256 por fila" as S #E8F5E9
+actor Jugador
+Jugador --> P : teclado
+P --> D : InputState
+D --> P : estado del mundo
+D --> E : GameEvent
+E --> S : RUN_ENDED -> guardar perfil
+S --> P : PlayerProfileDTO (sin integridad)
+note bottom of D
+Estilo: arquitectura en capas con nucleo de dominio independiente
+de la interfaz (dependencias hacia el dominio) y eventos para
+desacoplar la persistencia.
+end note
+@enduml

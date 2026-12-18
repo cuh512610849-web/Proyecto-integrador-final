@@ -1,0 +1,12 @@
+package com.bossrush.boss;
+
+/** Lista ordenada de jefes de la partida (versión inicial 0.9, antes de la refactorización). */
+public class BossRoster {
+    public int size() {
+        return 5;
+    }
+
+    public Boss create(int index) {
+        return new Boss(index);
+    }
+}

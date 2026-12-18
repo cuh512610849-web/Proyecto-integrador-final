@@ -1,0 +1,15 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+title Prototipo de baja fidelidad - Pantalla final
+salt
+{+
+  {^"VICTORIA / LA SOMBRA TE CONSUMIO"
+    Jefes derrotados: n/5
+    Golpes recibidos: n
+    Puntaje: n
+    [ ENTER para volver al menu ]
+  }
+}
+@enduml

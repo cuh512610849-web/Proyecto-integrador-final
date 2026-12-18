@@ -1,0 +1,19 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+skinparam roundcorner 8
+skinparam ArrowColor #444444
+title Diagrama de comunicacion - fin de partida y guardado de perfil
+hide footbox
+object ":World" as W
+object ":EventBus" as B
+object ":ProfileUpdater" as U
+object ":FileProfileRepository" as R
+object ":EventLog" as L
+W -> B : 1: publish(RUN_ENDED, RunResult)
+B -> U : 2: onEvent(RUN_ENDED, result)
+U -> R : 3: find(name)
+U -> R : 4: save(profile)
+B -> L : 5: onEvent(RUN_ENDED)
+@enduml

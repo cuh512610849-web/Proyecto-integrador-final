@@ -1,0 +1,23 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+skinparam roundcorner 8
+skinparam ArrowColor #444444
+title Diagrama de secuencia - turno de un jefe (State + Strategy)
+participant World
+participant Boss
+participant BossForm as "form: BossForm"
+participant AttackPattern as "pattern: AttackPattern"
+World -> Boss : update(ctx = World, dt)
+Boss -> Boss : updateForm(): ¿mutar?
+opt condicion de mutacion
+  Boss -> World : announce(BOSS_FORM_CHANGED)
+end
+Boss -> BossForm : update(boss, ctx, dt)
+BossForm --> Boss : posicion / intangibilidad
+Boss -> BossForm : nextPattern()
+BossForm --> Boss : pattern
+Boss -> AttackPattern : execute(boss, ctx)
+AttackPattern -> World : spawnProjectile / spawnMinion
+@enduml

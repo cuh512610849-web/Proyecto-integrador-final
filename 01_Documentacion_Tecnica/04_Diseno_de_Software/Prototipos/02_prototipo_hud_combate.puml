@@ -1,0 +1,14 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+title Prototipo de baja fidelidad - Pantalla de combate (HUD)
+salt
+{+
+  { "<&heart><&heart><&heart><&heart><&heart>" | "NOMBRE DEL JEFE  [==========    ]" | "JEFE 1/5  0:42" }
+  .
+  { . | . | "(arena 304x144 px con jefe, Ember, proyectiles y esbirros)" | . | . }
+  .
+  { "Mensaje del ultimo evento" }
+}
+@enduml

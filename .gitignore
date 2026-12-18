@@ -1,0 +1,27 @@
+# Compilacion
+target/
+build/
+out/
+*.class
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.vs/
+*.swp
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Datos locales del juego y secretos (nunca publicar)
+.bossrush/
+perfiles.csv
+.env
+*.pem
+*.key
+
+# Temporales de CI local
+surefire-reports/
+jacoco*.exec

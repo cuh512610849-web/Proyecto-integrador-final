@@ -1,0 +1,49 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+skinparam roundcorner 8
+skinparam ArrowColor #444444
+title Diagrama de componentes
+skinparam componentStyle uml2
+package "Ember Boss Rush (JAR)" {
+  component "ui\n(GamePanel, Main, SelfTest)" as UI
+  component "render\n(Renderer, SpriteFactory)" as RN
+  component "game\n(World)" as GM
+  component "boss\n(Boss, formas, ataques, creadores)" as BS
+  component "model\n(Player, Projectile, Minion)" as MD
+  component "events\n(EventBus, EventLog)" as EV
+  component "persistence\n(repositorio CSV)" as PS
+  component "dto\n(PlayerProfileDTO, Mapper)" as DT
+  component "core\n(config, validacion, puntaje)" as CR
+}
+interface "BossContext" as BC
+interface "ProfileRepository" as PR
+interface "GameListener" as GL
+UI --> RN
+UI --> GM
+UI --> DT
+GM -down- BC
+BS ..> BC
+GM --> BS
+GM --> MD
+GM --> EV
+GM --> CR
+RN --> GM
+RN --> BS
+RN --> DT
+PS -up- PR
+UI ..> PR
+PS ..> GL
+EV -up- GL
+DT --> PS
+BS --> MD
+MD --> CR
+BS --> CR
+RN --> MD
+RN --> CR
+RN --> EV
+UI --> BS
+UI --> EV
+UI --> CR
+@enduml

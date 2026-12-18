@@ -1,0 +1,43 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+skinparam roundcorner 8
+skinparam ArrowColor #444444
+title Diagrama de actividades - ciclo de una partida
+start
+:Mostrar menu;
+repeat
+  :Escribir nombre;
+  if (¿Nombre valido?) then (no)
+    :Mostrar mensaje de error;
+  else (si)
+  endif
+repeat while (¿Nombre valido y ENTER?) is (no) not (si)
+:Crear perfil de partida (Ember con 5 corazones);
+repeat :Jefe i = 1..5
+  :Presentar jefe (INTRO 2 s);
+  while (¿Jefe vivo y Ember vivo?) is (si)
+    :Leer entrada (mover, atacar, esquivar, pausa);
+    :Actualizar Ember, jefe, esbirros y proyectiles;
+    if (¿Espada golpea?) then (si)
+      :Dañar jefe/esbirros y desviar proyectiles;
+    endif
+    if (¿Contacto o proyectil y sin invulnerabilidad?) then (si)
+      :Restar un corazon y activar invulnerabilidad;
+    endif
+    if (¿Vida del jefe <= umbral o temporizador?) then (si)
+      :Mutar forma (Sombra <-> Slime);
+    endif
+  endwhile (no)
+  if (¿Ember sin corazones?) then (si)
+    :Registrar derrota;
+    stop
+  endif
+  :Jefe derrotado, curar 2 corazones;
+repeat while (¿Quedan jefes?) is (si) not (no)
+:Registrar victoria y calcular puntaje;
+:Guardar perfil (observador);
+:Mostrar pantalla final;
+stop
+@enduml

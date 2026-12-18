@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="JUnit Jupiter" tests="62" skipped="0" failures="0" errors="0" time="0.897" hostname="vm" timestamp="2026-12-15T20:37:54">
+<properties>
+<property name="file.encoding" value="UTF-8"/>
+<property name="file.separator" value="/"/>
+<property name="java.awt.headless" value="true"/>
+<property name="java.class.path" value="/usr/share/java/junit-platform-console-standalone.jar"/>
+<property name="java.class.version" value="65.0"/>
+<property name="java.home" value="/usr/lib/jvm/java-21-openjdk-amd64"/>
+<property name="java.io.tmpdir" value="/tmp"/>
+<property name="java.library.path" value="/usr/java/packages/lib:/usr/lib/x86_64-linux-gnu/jni:/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/usr/lib/jni:/lib:/usr/lib"/>
+<property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+<property name="java.runtime.version" value="21.0.13.1+2-1-24.04.1-Ubuntu"/>
+<property name="java.specification.name" value="Java Platform API Specification"/>
+<property name="java.specification.vendor" value="Oracle Corporation"/>
+<property name="java.specification.version" value="21"/>
+<property name="java.vendor" value="Ubuntu"/>
+<property name="java.vendor.url" value="https://ubuntu.com/"/>
+<property name="java.vendor.url.bug" value="https://bugs.launchpad.net/ubuntu/+source/openjdk-21"/>
+<property name="java.version" value="21.0.13.1"/>
+<property name="java.version.date" value="2026-11-17"/>
+<property name="java.vm.compressedOopsMode" value="32-bit"/>
+<property name="java.vm.info" value="mixed mode, sharing"/>
+<property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+<property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+<property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+<property name="java.vm.specification.version" value="21"/>
+<property name="java.vm.vendor" value="Ubuntu"/>
+<property name="java.vm.version" value="21.0.13.1+2-1-24.04.1-Ubuntu"/>
+<property name="jdk.debug" value="release"/>
+<property name="line.separator" value="
+"/>
+<property name="native.encoding" value="ANSI_X3.4-1968"/>
+<property name="os.arch" value="amd64"/>
+<property name="os.name" value="Linux"/>
+<property name="os.version" value="6.18.44-fc-v1782"/>
+<property name="path.separator" value=":"/>
+<property name="stderr.encoding" value="ANSI_X3.4-1968"/>
+<property name="stdout.encoding" value="ANSI_X3.4-1968"/>
+<property name="sun.arch.data.model" value="64"/>
+<property name="sun.boot.library.path" value="/usr/lib/jvm/java-21-openjdk-amd64/lib"/>
+<property name="sun.cpu.endian" value="little"/>
+<property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+<property name="sun.java.command" value="/usr/share/java/junit-platform-console-standalone.jar --class-path /tmp/lcls:/tmp/ltcls --scan-class-path /tmp/ltcls --reports-dir /tmp/lreports --details tree --disable-banner"/>
+<property name="sun.java.launcher" value="SUN_STANDARD"/>
+<property name="sun.jnu.encoding" value="ANSI_X3.4-1968"/>
+<property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+<property name="user.country" value="US"/>
+<property name="user.dir" value="/tmp/legacy_run/03_Software"/>
+<property name="user.home" value="/root"/>
+<property name="user.language" value="en"/>
+<property name="user.name" value="root"/>
+<property name="user.timezone" value="Etc/UTC"/>
+</properties>
+<testcase name="changesFormWhenHealthDropsBelowThreshold(int)[4]" classname="com.bossrush.BossBehaviorTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.BossBehaviorTest]/[test-template:changesFormWhenHealthDropsBelowThreshold(int)]/[test-template-invocation:#4]
+display-name: [4] 3
+]]></system-out>
+</testcase>
+<testcase name="princeSpriteHasExpectedSizeAndOrangeHair()" classname="com.bossrush.RenderAndSelfTest" time="0.002">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.RenderAndSelfTest]/[method:princeSpriteHasExpectedSizeAndOrangeHair()]
+display-name: princeSpriteHasExpectedSizeAndOrangeHair()
+]]></system-out>
+</testcase>
+<testcase name="changesFormWhenHealthDropsBelowThreshold(int)[3]" classname="com.bossrush.BossBehaviorTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.BossBehaviorTest]/[test-template:changesFormWhenHealthDropsBelowThreshold(int)]/[test-template-invocation:#3]
+display-name: [3] 2
+]]></system-out>
+</testcase>
+<testcase name="invalidBossIndexIsRejected()" classname="com.bossrush.BossBehaviorTest" time="0.006">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.BossBehaviorTest]/[method:invalidBossIndexIsRejected()]
+display-name: invalidBossIndexIsRejected()
+]]></system-out>
+</testcase>
+<testcase name="changesFormWhenHealthDropsBelowThreshold(int)[2]" classname="com.bossrush.BossBehaviorTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.BossBehaviorTest]/[test-template:changesFormWhenHealthDropsBelowThreshold(int)]/[test-template-invocation:#2]
+display-name: [2] 1
+]]></system-out>
+</testcase>
+<testcase name="changesFormWhenHealthDropsBelowThreshold(int)[1]" classname="com.bossrush.BossBehaviorTest" time="0.021">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.BossBehaviorTest]/[test-template:changesFormWhenHealthDropsBelowThreshold(int)]/[test-template-invocation:#1]
+display-name: [1] 0
+]]></system-out>
+</testcase>
+<testcase name="scoreCalculatorHandlesBoundaries()" classname="com.bossrush.PersistenceAndDtoTest" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.PersistenceAndDtoTest]/[method:scoreCalculatorHandlesBoundaries()]
+display-name: scoreCalculatorHandlesBoundaries()
+]]></system-out>
+</testcase>
+<testcase name="rendersEveryStateWithoutErrors()" classname="com.bossrush.RenderAndSelfTest" time="0.07">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.RenderAndSelfTest]/[method:rendersEveryStateWithoutErrors()]
+display-name: rendersEveryStateWithoutErrors()
+]]></system-out>
+</testcase>
+<testcase name="rejectsInvalidNames(String)[9]" classname="com.bossrush.NameValidatorTest" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.NameValidatorTest]/[test-template:rejectsInvalidNames(java.lang.String)]/[test-template-invocation:#9]
+display-name: [9] <script>
+]]></system-out>
+</testcase>
+<testcase name="slimeFormCanBeDamagedAndDies()" classname="com.bossrush.BossBehaviorTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.BossBehaviorTest]/[method:slimeFormCanBeDamagedAndDies()]
+display-name: slimeFormCanBeDamagedAndDies()
+]]></system-out>
+</testcase>
+<testcase name="rejectsInvalidNames(String)[8]" classname="com.bossrush.NameValidatorTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.NameValidatorTest]/[test-template:rejectsInvalidNames(java.lang.String)]/[test-template-invocation:#8]
+display-name: [8] a"b c
+]]></system-out>
+</testcase>
+<testcase name="rejectsInvalidNames(String)[7]" classname="com.bossrush.NameValidatorTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.NameValidatorTest]/[test-template:rejectsInvalidNames(java.lang.String)]/[test-template-invocation:#7]
+display-name: [7] ../x
+]]></system-out>
+</testcase>
+<testcase name="rejectsInvalidNames(String)[6]" classname="com.bossrush.NameValidatorTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.NameValidatorTest]/[test-template:rejectsInvalidNames(java.lang.String)]/[test-template-invocation:#6]
+display-name: [6] Em;ber
+]]></system-out>
+</testcase>
+<testcase name="rejectsInvalidNames(String)[5]" classname="com.bossrush.NameValidatorTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.NameValidatorTest]/[test-template:rejectsInvalidNames(java.lang.String)]/[test-template-invocation:#5]
+display-name: [5] Ember 
+]]></system-out>
+</testcase>
+<testcase name="updaterAccumulatesRunsAndKeepsBest()" classname="com.bossrush.PersistenceAndDtoTest" time="0.062">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.PersistenceAndDtoTest]/[method:updaterAccumulatesRunsAndKeepsBest()]
+display-name: updaterAccumulatesRunsAndKeepsBest()
+]]></system-out>
+</testcase>
+<testcase name="rejectsInvalidNames(String)[4]" classname="com.bossrush.NameValidatorTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.NameValidatorTest]/[test-template:rejectsInvalidNames(java.lang.String)]/[test-template-invocation:#4]
+display-name: [4]  Ember
+]]></system-out>
+</testcase>
+<testcase name="rejectsInvalidNames(String)[3]" classname="com.bossrush.NameValidatorTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.NameValidatorTest]/[test-template:rejectsInvalidNames(java.lang.String)]/[test-template-invocation:#3]
+display-name: [3] Abcdefghijk12
+]]></system-out>
+</testcase>
+<testcase name="rejectsInvalidNames(String)[2]" classname="com.bossrush.NameValidatorTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.NameValidatorTest]/[test-template:rejectsInvalidNames(java.lang.String)]/[test-template-invocation:#2]
+display-name: [2] ab
+]]></system-out>
+</testcase>
+<testcase name="startingFormsMatchDesign()" classname="com.bossrush.BossBehaviorTest" time="0.026">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.BossBehaviorTest]/[method:startingFormsMatchDesign()]
+display-name: startingFormsMatchDesign()
+]]></system-out>
+</testcase>
+<testcase name="rejectsInvalidNames(String)[1]" classname="com.bossrush.NameValidatorTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.NameValidatorTest]/[test-template:rejectsInvalidNames(java.lang.String)]/[test-template-invocation:#1]
+display-name: [1] 
+]]></system-out>
+</testcase>
+<testcase name="shadowFormBecomesIntangibleAndIgnoresDamage()" classname="com.bossrush.BossBehaviorTest" time="0.003">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.BossBehaviorTest]/[method:shadowFormBecomesIntangibleAndIgnoresDamage()]
+display-name: shadowFormBecomesIntangibleAndIgnoresDamage()
+]]></system-out>
+</testcase>
+<testcase name="invalidNameBlocksStartAndShowsMessage()" classname="com.bossrush.WorldFlowTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.WorldFlowTest]/[method:invalidNameBlocksStartAndShowsMessage()]
+display-name: invalidNameBlocksStartAndShowsMessage()
+]]></system-out>
+</testcase>
+<testcase name="swordDamagesBossInSlimeFormAndPublishesEvent()" classname="com.bossrush.WorldFlowTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.WorldFlowTest]/[method:swordDamagesBossInSlimeFormAndPublishesEvent()]
+display-name: swordDamagesBossInSlimeFormAndPublishesEvent()
+]]></system-out>
+</testcase>
+<testcase name="rendersBothFormsOfEveryBoss()" classname="com.bossrush.RenderAndSelfTest" time="0.375">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.RenderAndSelfTest]/[method:rendersBothFormsOfEveryBoss()]
+display-name: rendersBothFormsOfEveryBoss()
+]]></system-out>
+</testcase>
+<testcase name="defeatingBossHealsAndAdvancesToNextBoss()" classname="com.bossrush.WorldFlowTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.WorldFlowTest]/[method:defeatingBossHealsAndAdvancesToNextBoss()]
+display-name: defeatingBossHealsAndAdvancesToNextBoss()
+]]></system-out>
+</testcase>
+<testcase name="pauseFreezesSimulation()" classname="com.bossrush.WorldFlowTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.WorldFlowTest]/[method:pauseFreezesSimulation()]
+display-name: pauseFreezesSimulation()
+]]></system-out>
+</testcase>
+<testcase name="everyBossAttacksWithinTwelveSeconds(int)[1]" classname="com.bossrush.BossBehaviorTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.BossBehaviorTest]/[test-template:everyBossAttacksWithinTwelveSeconds(int)]/[test-template-invocation:#1]
+display-name: [1] 0
+]]></system-out>
+</testcase>
+<testcase name="playerDeathEndsRunWithGameOverAndResult()" classname="com.bossrush.WorldFlowTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.WorldFlowTest]/[method:playerDeathEndsRunWithGameOverAndResult()]
+display-name: playerDeathEndsRunWithGameOverAndResult()
+]]></system-out>
+</testcase>
+<testcase name="everyBossAttacksWithinTwelveSeconds(int)[3]" classname="com.bossrush.BossBehaviorTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.BossBehaviorTest]/[test-template:everyBossAttacksWithinTwelveSeconds(int)]/[test-template-invocation:#3]
+display-name: [3] 2
+]]></system-out>
+</testcase>
+<testcase name="everyBossAttacksWithinTwelveSeconds(int)[2]" classname="com.bossrush.BossBehaviorTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.BossBehaviorTest]/[test-template:everyBossAttacksWithinTwelveSeconds(int)]/[test-template-invocation:#2]
+display-name: [2] 1
+]]></system-out>
+</testcase>
+<testcase name="minionCountIsCapped()" classname="com.bossrush.BossBehaviorTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.BossBehaviorTest]/[method:minionCountIsCapped()]
+display-name: minionCountIsCapped()
+]]></system-out>
+</testcase>
+<testcase name="everyBossAttacksWithinTwelveSeconds(int)[5]" classname="com.bossrush.BossBehaviorTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.BossBehaviorTest]/[test-template:everyBossAttacksWithinTwelveSeconds(int)]/[test-template-invocation:#5]
+display-name: [5] 4
+]]></system-out>
+</testcase>
+<testcase name="everyBossAttacksWithinTwelveSeconds(int)[4]" classname="com.bossrush.BossBehaviorTest" time="0.004">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.BossBehaviorTest]/[test-template:everyBossAttacksWithinTwelveSeconds(int)]/[test-template-invocation:#4]
+display-name: [4] 3
+]]></system-out>
+</testcase>
+<testcase name="bossNeverLeavesArena(int)[3]" classname="com.bossrush.BossBehaviorTest" time="0.007">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.BossBehaviorTest]/[test-template:bossNeverLeavesArena(int)]/[test-template-invocation:#3]
+display-name: [3] 2
+]]></system-out>
+</testcase>
+<testcase name="bossNeverLeavesArena(int)[2]" classname="com.bossrush.BossBehaviorTest" time="0.008">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.BossBehaviorTest]/[test-template:bossNeverLeavesArena(int)]/[test-template-invocation:#2]
+display-name: [2] 1
+]]></system-out>
+</testcase>
+<testcase name="roundTripsProfiles()" classname="com.bossrush.PersistenceAndDtoTest" time="0.003">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.PersistenceAndDtoTest]/[method:roundTripsProfiles()]
+display-name: roundTripsProfiles()
+]]></system-out>
+</testcase>
+<testcase name="finalBossMorphsPeriodically()" classname="com.bossrush.BossBehaviorTest" time="0.003">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.BossBehaviorTest]/[method:finalBossMorphsPeriodically()]
+display-name: finalBossMorphsPeriodically()
+]]></system-out>
+</testcase>
+<testcase name="bossNeverLeavesArena(int)[5]" classname="com.bossrush.BossBehaviorTest" time="0.008">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.BossBehaviorTest]/[test-template:bossNeverLeavesArena(int)]/[test-template-invocation:#5]
+display-name: [5] 4
+]]></system-out>
+</testcase>
+<testcase name="dashGrantsInvulnerabilityAndHasCooldown()" classname="com.bossrush.PlayerTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.PlayerTest]/[method:dashGrantsInvulnerabilityAndHasCooldown()]
+display-name: dashGrantsInvulnerabilityAndHasCooldown()
+]]></system-out>
+</testcase>
+<testcase name="bossNeverLeavesArena(int)[4]" classname="com.bossrush.BossBehaviorTest" time="0.006">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.BossBehaviorTest]/[test-template:bossNeverLeavesArena(int)]/[test-template-invocation:#4]
+display-name: [4] 3
+]]></system-out>
+</testcase>
+<testcase name="rosterHasFiveDistinctBossesWithGrowingHealth()" classname="com.bossrush.BossBehaviorTest" time="0.006">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.BossBehaviorTest]/[method:rosterHasFiveDistinctBossesWithGrowingHealth()]
+display-name: rosterHasFiveDistinctBossesWithGrowingHealth()
+]]></system-out>
+</testcase>
+<testcase name="selfTestPassesHeadless()" classname="com.bossrush.RenderAndSelfTest" time="0.022">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.RenderAndSelfTest]/[method:selfTestPassesHeadless()]
+display-name: selfTestPassesHeadless()
+]]></system-out>
+</testcase>
+<testcase name="bossNeverLeavesArena(int)[1]" classname="com.bossrush.BossBehaviorTest" time="0.022">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.BossBehaviorTest]/[test-template:bossNeverLeavesArena(int)]/[test-template-invocation:#1]
+display-name: [1] 0
+]]></system-out>
+</testcase>
+<testcase name="acceptsValidNames(String)[3]" classname="com.bossrush.NameValidatorTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.NameValidatorTest]/[test-template:acceptsValidNames(java.lang.String)]/[test-template-invocation:#3]
+display-name: [3] Añil
+]]></system-out>
+</testcase>
+<testcase name="acceptsValidNames(String)[4]" classname="com.bossrush.NameValidatorTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.NameValidatorTest]/[test-template:acceptsValidNames(java.lang.String)]/[test-template-invocation:#4]
+display-name: [4] abc
+]]></system-out>
+</testcase>
+<testcase name="acceptsValidNames(String)[5]" classname="com.bossrush.NameValidatorTest" time="0.008">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.NameValidatorTest]/[test-template:acceptsValidNames(java.lang.String)]/[test-template-invocation:#5]
+display-name: [5] Abcdefghij12
+]]></system-out>
+</testcase>
+<testcase name="dtoDoesNotExposeIntegrityField()" classname="com.bossrush.PersistenceAndDtoTest" time="0.027">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.PersistenceAndDtoTest]/[method:dtoDoesNotExposeIntegrityField()]
+display-name: dtoDoesNotExposeIntegrityField()
+]]></system-out>
+</testcase>
+<testcase name="reportsHelpfulMessages()" classname="com.bossrush.NameValidatorTest" time="0.005">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.NameValidatorTest]/[method:reportsHelpfulMessages()]
+display-name: reportsHelpfulMessages()
+]]></system-out>
+</testcase>
+<testcase name="acceptsValidNames(String)[1]" classname="com.bossrush.NameValidatorTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.NameValidatorTest]/[test-template:acceptsValidNames(java.lang.String)]/[test-template-invocation:#1]
+display-name: [1] Ember
+]]></system-out>
+</testcase>
+<testcase name="healDoesNotExceedMaximum()" classname="com.bossrush.PlayerTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.PlayerTest]/[method:healDoesNotExceedMaximum()]
+display-name: healDoesNotExceedMaximum()
+]]></system-out>
+</testcase>
+<testcase name="damageGrantsTemporaryInvulnerability()" classname="com.bossrush.PlayerTest" time="0.002">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.PlayerTest]/[method:damageGrantsTemporaryInvulnerability()]
+display-name: damageGrantsTemporaryInvulnerability()
+]]></system-out>
+</testcase>
+<testcase name="acceptsValidNames(String)[2]" classname="com.bossrush.NameValidatorTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.NameValidatorTest]/[test-template:acceptsValidNames(java.lang.String)]/[test-template-invocation:#2]
+display-name: [2] Pri 12
+]]></system-out>
+</testcase>
+<testcase name="staysInsideArena()" classname="com.bossrush.PlayerTest" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.PlayerTest]/[method:staysInsideArena()]
+display-name: staysInsideArena()
+]]></system-out>
+</testcase>
+<testcase name="projectileHurtsPlayerOnceThenInvulnerability()" classname="com.bossrush.WorldFlowTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.WorldFlowTest]/[method:projectileHurtsPlayerOnceThenInvulnerability()]
+display-name: projectileHurtsPlayerOnceThenInvulnerability()
+]]></system-out>
+</testcase>
+<testcase name="swordDeflectsProjectiles()" classname="com.bossrush.WorldFlowTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.WorldFlowTest]/[method:swordDeflectsProjectiles()]
+display-name: swordDeflectsProjectiles()
+]]></system-out>
+</testcase>
+<testcase name="validNameStartsRunWithIntroThenFight()" classname="com.bossrush.WorldFlowTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.WorldFlowTest]/[method:validNameStartsRunWithIntroThenFight()]
+display-name: validNameStartsRunWithIntroThenFight()
+]]></system-out>
+</testcase>
+<testcase name="swordSwingIsConsumedOnceAndHasCooldown()" classname="com.bossrush.PlayerTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.PlayerTest]/[method:swordSwingIsConsumedOnceAndHasCooldown()]
+display-name: swordSwingIsConsumedOnceAndHasCooldown()
+]]></system-out>
+</testcase>
+<testcase name="completeRunAgainstFiveBossesEndsInVictory()" classname="com.bossrush.WorldFlowTest" time="0.005">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.WorldFlowTest]/[method:completeRunAgainstFiveBossesEndsInVictory()]
+display-name: completeRunAgainstFiveBossesEndsInVictory()
+]]></system-out>
+</testcase>
+<testcase name="rejectsTamperedRows()" classname="com.bossrush.PersistenceAndDtoTest" time="0.011">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.PersistenceAndDtoTest]/[method:rejectsTamperedRows()]
+display-name: rejectsTamperedRows()
+]]></system-out>
+</testcase>
+<testcase name="typingIsLimitedAndFiltered()" classname="com.bossrush.WorldFlowTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.WorldFlowTest]/[method:typingIsLimitedAndFiltered()]
+display-name: typingIsLimitedAndFiltered()
+]]></system-out>
+</testcase>
+<testcase name="refusesToSaveInvalidNames()" classname="com.bossrush.PersistenceAndDtoTest" time="0.004">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.PersistenceAndDtoTest]/[method:refusesToSaveInvalidNames()]
+display-name: refusesToSaveInvalidNames()
+]]></system-out>
+</testcase>
+<testcase name="movesAtConstantSpeedAndNormalizesDiagonals()" classname="com.bossrush.PlayerTest" time="0">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:com.bossrush.PlayerTest]/[method:movesAtConstantSpeedAndNormalizesDiagonals()]
+display-name: movesAtConstantSpeedAndNormalizesDiagonals()
+]]></system-out>
+</testcase>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]
+display-name: JUnit Jupiter
+]]></system-out>
+</testsuite>

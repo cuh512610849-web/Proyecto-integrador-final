@@ -1,0 +1,98 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+skinparam roundcorner 8
+skinparam ArrowColor #444444
+title Diagrama de clases - paquete boss (State + Strategy + Factory Method)
+hide empty members
+interface BossContext {
+  +target(): Entity
+  +random(): Random
+  +spawnProjectile(x,y,angle,speed)
+  +spawnMinion(x,y)
+  +announce(event,data)
+}
+interface BossForm <<State>> {
+  +kind(): FormKind
+  +enter(boss)
+  +update(boss, ctx, dt)
+  +radiusScale(): double
+  +attackInterval(): double
+  +nextPattern(): AttackPattern
+}
+abstract class AbstractForm {
+  -interval: double
+  -patterns: List<AttackPattern>
+  -next: int
+}
+class SombraForm {
+  +CYCLE = 3.0
+  +INTANGIBLE_FROM = 2.5
+}
+class SlimeForm {
+  -hopTimer: double
+}
+interface AttackPattern <<Strategy>> {
+  +execute(boss, ctx)
+}
+class AttackPatterns <<fabrica de estrategias>> {
+  +aimed(count, spread, speed)
+  +radial(count, speed)
+  +spiral(count, speed)
+  +dash(speed, seconds)
+  +summon(count)
+  +teleportShot(count, spread, speed)
+}
+class Boss {
+  -index: int
+  +name: String
+  +hp: double
+  +maxHp: double
+  -intangible: boolean
+  +update(ctx, dt)
+  +damage(amount): boolean
+  +startDash(vx, vy, seconds)
+  +formKind(): FormKind
+}
+interface BossCreator <<Factory Method>> {
+  +create(): Boss
+}
+class BossCreators {
+}
+class SombraErrante
+class MasaUmbria
+class VeloDelEco
+class HidraSombria
+class ReyInforme
+class BossRoster {
+  +size(): int
+  +create(index): Boss
+}
+class Entity {
+  +x: double
+  +y: double
+  +radius: double
+}
+BossForm <|.. AbstractForm
+AbstractForm <|-- SombraForm
+AbstractForm <|-- SlimeForm
+AbstractForm "1" o-- "*" AttackPattern
+AttackPatterns ..> AttackPattern : crea
+Entity <|-- Boss
+Boss "1" o-- "2" BossForm : sombra / slime
+Boss ..> BossContext : usa
+BossForm ..> BossContext
+BossCreator <|.. SombraErrante
+BossCreator <|.. MasaUmbria
+BossCreator <|.. VeloDelEco
+BossCreator <|.. HidraSombria
+BossCreator <|.. ReyInforme
+BossCreators +-- SombraErrante
+BossCreators +-- MasaUmbria
+BossCreators +-- VeloDelEco
+BossCreators +-- HidraSombria
+BossCreators +-- ReyInforme
+SombraErrante ..> Boss : crea
+BossRoster "1" o-- "5" BossCreator
+@enduml

@@ -1,0 +1,19 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+title Prototipo de baja fidelidad - Menu principal
+salt
+{+
+  {^"EMBER - BOSS RUSH DE SOMBRAS"
+    .
+    [ Sprite del principe (32x48) ]
+    .
+    NOMBRE: | "Ember_____"
+    <color:red>Mensaje de error / resumen del perfil
+    [ ENTER para comenzar ]
+    .
+    Flechas/WASD mover  J atacar  K esquivar  P pausa
+  }
+}
+@enduml

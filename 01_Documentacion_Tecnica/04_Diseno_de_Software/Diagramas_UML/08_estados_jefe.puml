@@ -1,0 +1,26 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+skinparam roundcorner 8
+skinparam ArrowColor #444444
+title Diagrama de maquina de estados - forma de un jefe comun
+[*] --> Sombra : jefes 1, 3, 4 y 5
+[*] --> Slime : jefe 2
+state Sombra {
+  [*] --> Tangible
+  Tangible --> Intangible : age mod 3 s > 2.5 s
+  Intangible --> Tangible : age mod 3 s <= 2.5 s
+}
+state Slime {
+  [*] --> Reposo
+  Reposo --> Salto : 0.9 s sin saltar
+  Salto --> Reposo : aterriza / onda de 6 proyectiles
+}
+Sombra --> Slime : vida <= umbral (una vez)
+Slime --> Sombra : vida <= umbral (una vez)
+Sombra --> Slime : temporizador 7 s (jefe final)
+Slime --> Sombra : temporizador 7 s (jefe final)
+Sombra --> [*] : vida = 0
+Slime --> [*] : vida = 0
+@enduml

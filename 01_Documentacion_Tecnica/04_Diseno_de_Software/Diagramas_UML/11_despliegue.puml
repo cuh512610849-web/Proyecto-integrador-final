@@ -1,0 +1,25 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+skinparam roundcorner 8
+skinparam ArrowColor #444444
+title Diagrama de despliegue
+node "Equipo del jugador\n(Windows / macOS / Linux)" as PC {
+  node "JRE 21" as JRE {
+    artifact "ember-boss-rush-1.0.0.jar" as JAR
+  }
+  database "~/.bossrush/perfiles.csv" as CSV
+}
+node "GitHub" as GH {
+  node "GitHub Actions\n(ubuntu-latest, JDK 21)" as GA {
+    artifact "ci-cd.yml" as WF
+  }
+  artifact "Release v1.0.0\n(JAR + SHA256SUMS.txt)" as REL
+}
+actor Desarrollador
+Desarrollador --> GH : git push / tag v1.0.0
+WF --> REL : publica artefacto
+REL ..> JAR : descarga manual
+JAR --> CSV : lee / escribe
+@enduml

@@ -1,0 +1,20 @@
+@startuml
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam defaultFontName DejaVu Sans
+skinparam roundcorner 8
+skinparam ArrowColor #444444
+title Diagrama de maquina de estados - estados de la partida (World.State)
+[*] --> MENU
+MENU --> MENU : nombre invalido
+MENU --> INTRO : ENTER con nombre valido
+INTRO --> FIGHT : 2 s
+FIGHT --> PAUSED : P
+PAUSED --> FIGHT : P
+FIGHT --> BOSS_DOWN : jefe derrotado
+BOSS_DOWN --> INTRO : quedan jefes (curar 2)
+BOSS_DOWN --> WIN : era el ultimo jefe
+FIGHT --> GAME_OVER : Ember sin corazones
+GAME_OVER --> MENU : ENTER
+WIN --> MENU : ENTER
+@enduml
