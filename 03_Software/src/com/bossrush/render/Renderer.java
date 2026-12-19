@@ -344,8 +344,7 @@ public class Renderer {
 
     private void drawMenu(Graphics2D g, World w, PlayerProfileDTO profile) {
         g.setFont(big);
-        center(g, "EMBER", 36, new Color(0xFF8A3D));
-        center(g, "BOSS RUSH DE SOMBRAS", 54, new Color(0xC9B8FF));
+        center(g, "BEFORE GNOSIS", 46, new Color(0xFF8A3D));
         g.setFont(font);
         BufferedImage prince = sprites.prince(((int) (w.clock * 2)) % 2, 0);
         g.drawImage(prince, 160 - 16, 62, 32, 48, null);
