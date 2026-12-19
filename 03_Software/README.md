@@ -1,4 +1,4 @@
-# main
+# Software
 
 Código fuente (`src/`), pruebas (`tests/`), configuración (`config/`), notas de persistencia (`database/`) y scripts (`scripts/`).
 
